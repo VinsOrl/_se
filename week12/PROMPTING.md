@@ -28,6 +28,5 @@ STEPS
 
 RULES
 - Put findings, questions and problems in .md files. Text replies to me: 1-2 lines saying which .md to read.
-- Use /code-review-skill to review the Lean files and README before finishing.
-- Use /security-audit to check the install and setup steps are safe, and fix anything that needs fixing.
-- Git: if you commit, author as me (VinsOrl), no Claude co-author or attribution lines.
+- Use /code-review-skill to review the Lean files and README before finishing. (if needed)
+- Use /security-audit to check the install and setup steps are safe, and fix anything that needs fixing. (if needed)
