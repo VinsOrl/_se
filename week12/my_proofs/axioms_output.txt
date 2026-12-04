@@ -1,0 +1,25 @@
+'Week12.imp_self'' does not depend on any axioms
+'Week12.modus_ponens' does not depend on any axioms
+'Week12.chain' does not depend on any axioms
+'Week12.swap_args' does not depend on any axioms
+'Week12.chain_minilib' does not depend on any axioms
+'Week12.and_swap' does not depend on any axioms
+'Week12.or_swap' does not depend on any axioms
+'Week12.and_comm_iff' does not depend on any axioms
+'Week12.and_or_distrib' does not depend on any axioms
+'Week12.not_or_iff' does not depend on any axioms
+'Week12.from_false' does not depend on any axioms
+'Week12.both_ways' does not depend on any axioms
+'Week12.contra' does not depend on any axioms
+'Week12.dne'' depends on axioms: [Minilib.em]
+'Week12.not_and_to_or' depends on axioms: [Minilib.em]
+'Week12.peirce' depends on axioms: [Minilib.em]
+'Week12.dne_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Week12.add_zero_all' does not depend on any axioms
+'Week12.exists_square_four' does not depend on any axioms
+'Week12.exists_weaken' does not depend on any axioms
+'Week12.forall_exists_bigger' does not depend on any axioms
+'Week12.not_exists_biggest' does not depend on any axioms
+'Week12.not_exists_iff' does not depend on any axioms
+'Week12.counterexample' depends on axioms: [Minilib.em]
+'Week12.zero_add'' does not depend on any axioms
