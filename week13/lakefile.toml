@@ -1,0 +1,9 @@
+name = "my_proofs"
+defaultTargets = ["Proofs"]
+
+[[require]]
+name = "minilib"
+path = "../minilib_clone/lean-minilib"
+
+[[lean_lib]]
+name = "Proofs"
